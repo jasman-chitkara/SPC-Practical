@@ -1,0 +1,40 @@
+#include <stdio.h>
+
+int main()
+{
+    int marks[50], n, i, total = 0, highest, lowest;
+    float average;
+
+    printf("Enter number of students: ");
+    scanf("%d", &n);
+
+    printf("Enter marks of %d students:\n", n);
+    for(i = 0; i < n; i++)
+    {
+        printf("Student %d: ", i + 1);
+        scanf("%d", &marks[i]);
+    }
+
+    highest = marks[0];
+    lowest = marks[0];
+
+    for(i = 0; i < n; i++)
+    {
+        total = total + marks[i];
+
+        if(marks[i] > highest)
+            highest = marks[i];
+
+        if(marks[i] < lowest)
+            lowest = marks[i];
+    }
+
+    average = (float)total / n;
+
+    printf("\nTotal marks = %d\n", total);
+    printf("Average marks = %.2f\n", average);
+    printf("Highest marks = %d\n", highest);
+    printf("Lowest marks = %d", lowest);
+
+    return 0;
+}

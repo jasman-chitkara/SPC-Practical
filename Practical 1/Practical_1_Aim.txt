@@ -1,0 +1,20 @@
+PRACTICAL 1
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Install C compiler (GCC/Code::Blocks), set up IDE, compile and run the first
+"Hello, World!" program.
+
+CONCEPTS USED:
+This experiment uses basic concepts of C programming including IDE setup, GCC
+compiler, header files, main() function and printf() function to display
+output on screen.
+
+FILES IN THIS FOLDER:
+- Practical_1.c : C source code
+- Practical_1_Aim.txt : this file
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_1.c -o Practical_1
+  ./Practical_1

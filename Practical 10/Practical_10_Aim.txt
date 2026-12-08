@@ -1,0 +1,22 @@
+PRACTICAL 10
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Create a program that calculates grades based on marks using if-else and else-
+if ladder. Implement a switch-case for displaying grade remarks.
+
+CONCEPTS USED:
+- if-else and else-if ladder
+- switch-case statement
+- Relational and Logical Operators
+- Character data type
+- Input and Output Functions
+
+FILES IN THIS FOLDER:
+- Practical_10.c : C source code
+- Practical_10_Aim.txt : this file
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_10.c -o Practical_10
+  ./Practical_10

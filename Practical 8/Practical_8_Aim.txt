@@ -1,0 +1,30 @@
+PRACTICAL 8
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Write a program to find the greatest among three numbers using:
+  (a) Conditional operator
+  (b) If-else statement
+Also perform type casting between int, float and char types (part c).
+
+CONCEPTS USED:
+- Conditional Operator (?:)
+- If-Else Statement
+- Relational Operators
+- Variables and Data Types
+- Input and Output Functions
+- Type Casting (int, float, char)
+
+FILES IN THIS FOLDER:
+- Practical_8.c : C source code
+- Practical_8_Aim.txt : this file
+
+PARTS (select at run time from the menu in Practical_8.c):
+  (a) Greatest of three numbers (conditional operator)
+  (b) Greatest of three numbers (if-else)
+  (c) Type casting between int, float and char
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_8.c -o Practical_8
+  ./Practical_8

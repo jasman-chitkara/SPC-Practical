@@ -1,0 +1,21 @@
+PRACTICAL 32
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Write a program to add two numbers and display the sum.
+
+CONCEPTS USED:
+- Variables and Data Types
+- Arithmetic Operator (+)
+- Input and Output Functions
+- scanf() and printf()
+- Integer Addition
+
+FILES IN THIS FOLDER:
+- Practical_32.c : C source code
+- Practical_32_Aim.txt : this file
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_32.c -o Practical_32
+  ./Practical_32

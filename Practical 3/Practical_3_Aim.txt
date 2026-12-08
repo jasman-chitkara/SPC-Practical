@@ -1,0 +1,23 @@
+PRACTICAL 3
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Write a program using macros and preprocessor directives. Use #define to
+create constants and include stdio.h. Demonstrate the effect of comments in
+your code.
+
+CONCEPTS USED:
+- Preprocessor directives (#include, #define)
+- Symbolic constants using #define
+- Macro with arguments (SQUARE(x))
+- Conditional compilation (#ifdef, #ifndef)
+- Effect of comments (ignored by the compiler)
+
+FILES IN THIS FOLDER:
+- Practical_3.c : C source code
+- Practical_3_Aim.txt : this file
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_3.c -o Practical_3
+  ./Practical_3

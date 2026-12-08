@@ -1,0 +1,21 @@
+PRACTICAL 12
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Write a program to check a number is Armstrong or not using For loop.
+
+CONCEPTS USED:
+- For Loop
+- Arithmetic Operators
+- Variables and Data Types
+- Modulus Operator (%)
+- Input and Output Functions
+
+FILES IN THIS FOLDER:
+- Practical_12.c : C source code
+- Practical_12_Aim.txt : this file
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_12.c -o Practical_12
+  ./Practical_12

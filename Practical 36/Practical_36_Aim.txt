@@ -1,0 +1,22 @@
+PRACTICAL 36
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Write a program to perform the following operations on a 1D-Array:
+  Insert, Update, Delete, Display and Search
+
+CONCEPTS USED:
+- One Dimensional Array
+- For Loop
+- Conditional Statements
+- Array Operations
+- Input and Output Functions
+
+FILES IN THIS FOLDER:
+- Practical_36.c : C source code
+- Practical_36_Aim.txt : this file
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_36.c -o Practical_36
+  ./Practical_36

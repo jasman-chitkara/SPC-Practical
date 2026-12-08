@@ -1,0 +1,28 @@
+PRACTICAL 9
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Write a program to evaluate each of the following equations:
+  (i)   V = u + at
+  (ii)  S = ut + 1/2at²
+  (iii) T = 2*a + √b + 9c
+  (iv)  H = √(b² + p²)
+
+CONCEPTS USED:
+- Arithmetic Operators
+- Mathematical Expressions
+- Variables and Data Types
+- sqrt() Function
+- Input and Output Functions
+- Header Files <stdio.h> and <math.h>
+
+FILES IN THIS FOLDER:
+- Practical_9.c : C source code
+- Practical_9_Aim.txt : this file
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_9.c -o Practical_9 -lm
+  ./Practical_9
+
+NOTE: Uses <math.h>. On Linux/macOS compile with:  gcc Practical_9.c -o Practical_9 -lm

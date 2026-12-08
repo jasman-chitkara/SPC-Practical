@@ -1,0 +1,21 @@
+PRACTICAL 19
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Write a program to display prime numbers between intervals using a function.
+
+CONCEPTS USED:
+- User-defined Functions
+- Function with return value (isPrime)
+- for loop and Conditional Statements
+- Prime numbers
+- Input and Output Functions
+
+FILES IN THIS FOLDER:
+- Practical_19.c : C source code
+- Practical_19_Aim.txt : this file
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_19.c -o Practical_19
+  ./Practical_19

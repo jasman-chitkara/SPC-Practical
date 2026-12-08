@@ -1,0 +1,21 @@
+PRACTICAL 24
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Write a program matrix multiplication using the concept of 2D array
+
+CONCEPTS USED:
+- Two Dimensional Arrays
+- Nested Loops
+- Matrix Multiplication
+- Variables and Data Types
+- Input and Output Functions
+
+FILES IN THIS FOLDER:
+- Practical_24.c : C source code
+- Practical_24_Aim.txt : this file
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_24.c -o Practical_24
+  ./Practical_24

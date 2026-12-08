@@ -1,0 +1,22 @@
+PRACTICAL 20
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Write user-defined functions for (a) calculating factorial, (b) checking prime
+number, and (c) swapping two numbers.
+
+CONCEPTS USED:
+- User-defined Functions
+- Function Declaration, Definition and Calling
+- Function with return value (factorial, isPrime)
+- Pointers and Call by Reference (swap)
+- Input and Output Functions
+
+FILES IN THIS FOLDER:
+- Practical_20.c : C source code
+- Practical_20_Aim.txt : this file
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_20.c -o Practical_20
+  ./Practical_20

@@ -1,0 +1,22 @@
+PRACTICAL 4
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Write a C program to take user input of name, age, and marks in three
+subjects. Print the details in a formatted way.
+
+CONCEPTS USED:
+- Variables and Data Types (char array, int, float)
+- scanf() and printf()
+- Format specifiers (%s, %d, %f)
+- Formatted output (field width and precision)
+- Arithmetic Operators
+
+FILES IN THIS FOLDER:
+- Practical_4.c : C source code
+- Practical_4_Aim.txt : this file
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_4.c -o Practical_4
+  ./Practical_4

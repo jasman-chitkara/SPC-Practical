@@ -1,0 +1,22 @@
+PRACTICAL 27
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Write a C program to add two distances in inch & feet using the concept of
+structures.
+
+CONCEPTS USED:
+- Structures
+- Variables and Data Types
+- Arithmetic Operations
+- Conditional Statements
+- Input and Output Functions
+
+FILES IN THIS FOLDER:
+- Practical_27.c : C source code
+- Practical_27_Aim.txt : this file
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_27.c -o Practical_27
+  ./Practical_27

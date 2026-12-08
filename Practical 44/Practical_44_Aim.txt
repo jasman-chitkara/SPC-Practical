@@ -1,0 +1,23 @@
+PRACTICAL 44
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Write a program to display the sum of the digits of a number by using the
+concept of recursion.
+
+CONCEPTS USED:
+- Recursion
+- Functions
+- Arithmetic Operators
+- Conditional Statements
+- Variables and Data Types
+- Input and Output Functions
+
+FILES IN THIS FOLDER:
+- Practical_44.c : C source code
+- Practical_44_Aim.txt : this file
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_44.c -o Practical_44
+  ./Practical_44

@@ -1,0 +1,32 @@
+PRACTICAL 16
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Write a program to print the following patterns:
+  (a)            (b)
+  *                   *
+  **                 **
+  ***               ***
+  ****             ****
+  *****           *****
+  ******         ******
+
+CONCEPTS USED:
+- Nested Loops
+- For Loop
+- Pattern Printing
+- Input and Output Functions
+- Loop Control Statements
+
+FILES IN THIS FOLDER:
+- Practical_16.c : C source code
+- Practical_16_Aim.txt : this file
+
+PARTS (select at run time from the menu in Practical_16.c):
+  (a) Left-aligned triangle of stars
+  (b) Right-aligned triangle of stars
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_16.c -o Practical_16
+  ./Practical_16

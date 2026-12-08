@@ -1,0 +1,23 @@
+PRACTICAL 37
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Write a program to calculate the sum of array elements by passing it to a
+function.
+
+CONCEPTS USED:
+- Functions
+- One Dimensional Array
+- Function Calling
+- For Loop
+- Variables and Data Types
+- Input and Output Functions
+
+FILES IN THIS FOLDER:
+- Practical_37.c : C source code
+- Practical_37_Aim.txt : this file
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_37.c -o Practical_37
+  ./Practical_37

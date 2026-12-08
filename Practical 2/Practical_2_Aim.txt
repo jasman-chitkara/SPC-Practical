@@ -1,0 +1,22 @@
+PRACTICAL 2
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Write a simple C program to print "Hello, C!" on the screen. Include comments,
+experiment with main() function and basic syntax. Compile and run the program.
+
+CONCEPTS USED:
+- Basic syntax and structure of a C program
+- main() function
+- Single-line (//) and multi-line (/* */) comments
+- printf() function and escape sequence (\n)
+- Header file (stdio.h)
+
+FILES IN THIS FOLDER:
+- Practical_2.c : C source code
+- Practical_2_Aim.txt : this file
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_2.c -o Practical_2
+  ./Practical_2

@@ -1,0 +1,22 @@
+PRACTICAL 5
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Declare variables of different types (int, float, char) and print them. Assign
+values to them and experiment with naming conventions and scope.
+
+CONCEPTS USED:
+- Variables and Data Types (int, float, char, double)
+- Naming conventions (camelCase, snake_case)
+- Local and Global variables
+- Block scope of a variable
+- printf() and format specifiers
+
+FILES IN THIS FOLDER:
+- Practical_5.c : C source code
+- Practical_5_Aim.txt : this file
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_5.c -o Practical_5
+  ./Practical_5

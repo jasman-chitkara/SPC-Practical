@@ -1,0 +1,28 @@
+PRACTICAL 22
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Create a program to store marks of students in an array, calculate total,
+average, and find highest/lowest marks. Also implement a 2D array for matrix
+addition.
+
+CONCEPTS USED:
+- One Dimensional Array
+- Two Dimensional Array
+- Nested Loops
+- Finding highest and lowest values
+- Type casting (average)
+- Input and Output Functions
+
+FILES IN THIS FOLDER:
+- Practical_22.c : C source code
+- Practical_22_Aim.txt : this file
+
+PARTS (select at run time from the menu in Practical_22.c):
+  (a) Marks of students using a 1D array
+  (b) Matrix addition using a 2D array
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_22.c -o Practical_22
+  ./Practical_22

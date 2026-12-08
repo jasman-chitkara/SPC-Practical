@@ -1,0 +1,21 @@
+PRACTICAL 28
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Write a C program to add two complex numbers using the concept of structures
+in C.
+
+CONCEPTS USED:
+- Structures
+- Variables and Data Types
+- Arithmetic Operations
+- Input and Output Functions
+
+FILES IN THIS FOLDER:
+- Practical_28.c : C source code
+- Practical_28_Aim.txt : this file
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_28.c -o Practical_28
+  ./Practical_28

@@ -1,0 +1,24 @@
+PRACTICAL 41
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Write a program to show the use of passing pointer as arguments to the
+functions.
+
+CONCEPTS USED:
+- Pointers
+- Functions
+- Call by Reference
+- Pointer Variables
+- Address Operator (&)
+- Dereference Operator (*)
+- Input and Output Functions
+
+FILES IN THIS FOLDER:
+- Practical_41.c : C source code
+- Practical_41_Aim.txt : this file
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_41.c -o Practical_41
+  ./Practical_41

@@ -1,0 +1,21 @@
+PRACTICAL 14
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Write a program to generate the Fibonacci series.
+
+CONCEPTS USED:
+- For Loop
+- Variables and Data Types
+- Arithmetic Operations
+- Loop Control Statement
+- Input and Output Functions
+
+FILES IN THIS FOLDER:
+- Practical_14.c : C source code
+- Practical_14_Aim.txt : this file
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_14.c -o Practical_14
+  ./Practical_14

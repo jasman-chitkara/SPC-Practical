@@ -1,0 +1,21 @@
+PRACTICAL 21
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Experiment with auto, static, register, and extern variables.
+
+CONCEPTS USED:
+- Storage Classes: auto, static, register, extern
+- Variable Lifetime and Scope
+- Local and Global Variables
+- Functions
+- for loop
+
+FILES IN THIS FOLDER:
+- Practical_21.c : C source code
+- Practical_21_Aim.txt : this file
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_21.c -o Practical_21
+  ./Practical_21

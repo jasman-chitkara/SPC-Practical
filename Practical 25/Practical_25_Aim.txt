@@ -1,0 +1,21 @@
+PRACTICAL 25
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Write a program to transpose a given matrix.
+
+CONCEPTS USED:
+- Two Dimensional Arrays
+- Nested Loops
+- Matrix Transpose
+- Variables and Data Types
+- Input and Output Functions
+
+FILES IN THIS FOLDER:
+- Practical_25.c : C source code
+- Practical_25_Aim.txt : this file
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_25.c -o Practical_25
+  ./Practical_25

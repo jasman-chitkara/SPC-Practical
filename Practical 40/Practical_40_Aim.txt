@@ -1,0 +1,27 @@
+PRACTICAL 40
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Write a program to swap two variables using the concept of call by value and
+call by reference.
+
+CONCEPTS USED:
+- Functions
+- Call by Value
+- Call by Reference
+- Pointers
+- Variables and Data Types
+- Input and Output Functions
+
+FILES IN THIS FOLDER:
+- Practical_40.c : C source code
+- Practical_40_Aim.txt : this file
+
+PARTS (select at run time from the menu in Practical_40.c):
+  (a) Swap using call by value
+  (b) Swap using call by reference
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_40.c -o Practical_40
+  ./Practical_40

@@ -1,0 +1,22 @@
+PRACTICAL 26
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Implement a structure for student details. Store multiple students in an array
+and display their information.
+
+CONCEPTS USED:
+- Structures
+- Array of Structures
+- Accessing members using the dot operator (.)
+- Strings (character arrays)
+- Loops and Input/Output Functions
+
+FILES IN THIS FOLDER:
+- Practical_26.c : C source code
+- Practical_26_Aim.txt : this file
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_26.c -o Practical_26
+  ./Practical_26

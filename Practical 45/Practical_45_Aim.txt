@@ -1,0 +1,26 @@
+PRACTICAL 45
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Write a Program in C to find and replace a specific string in a file and also
+display the total number of appearances of that string.
+
+CONCEPTS USED:
+- File Handling
+- Strings
+- String Functions
+- Loops
+- Conditional Statements
+- Input and Output Functions
+
+FILES IN THIS FOLDER:
+- Practical_45.c : C source code
+- data.txt : sample input file read by the program
+- Practical_45_Aim.txt : this file
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_45.c -o Practical_45
+  ./Practical_45
+
+NOTE: The program reads and then rewrites the file 'data.txt' in the same folder as the program. A sample data.txt is included. Run the program from inside this folder.

@@ -1,0 +1,25 @@
+PRACTICAL 30
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Write a menu driven C program to show the use of in-built string functions
+like strlen, strcat, strcpy, strcmp, strrev etc.
+
+CONCEPTS USED:
+- Strings
+- String Handling Functions
+- Menu Driven Program
+- Switch Case Statement
+- Header File <string.h>
+- Input and Output Functions
+
+FILES IN THIS FOLDER:
+- Practical_30.c : C source code
+- Practical_30_Aim.txt : this file
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_30.c -o Practical_30
+  ./Practical_30
+
+NOTE: strrev() is a non-standard function (available in Code::Blocks / MinGW on Windows). It is not part of standard GCC on Linux/macOS.

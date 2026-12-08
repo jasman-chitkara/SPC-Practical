@@ -1,0 +1,21 @@
+PRACTICAL 11
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Write a program using while loop to print the sum of first n natural numbers.
+
+CONCEPTS USED:
+- While Loop
+- Variables and Data Types
+- Arithmetic Operators
+- Loop Control Statement
+- Input and Output Functions
+
+FILES IN THIS FOLDER:
+- Practical_11.c : C source code
+- Practical_11_Aim.txt : this file
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_11.c -o Practical_11
+  ./Practical_11

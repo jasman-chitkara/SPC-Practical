@@ -1,0 +1,22 @@
+PRACTICAL 13
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Write the program to count the digits in a number and then print the reverse
+of the number also.
+
+CONCEPTS USED:
+- While Loop
+- Arithmetic Operators
+- Modulus Operator (%)
+- Variables and Data Types
+- Input and Output Functions
+
+FILES IN THIS FOLDER:
+- Practical_13.c : C source code
+- Practical_13_Aim.txt : this file
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_13.c -o Practical_13
+  ./Practical_13

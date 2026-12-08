@@ -1,0 +1,22 @@
+PRACTICAL 7
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Implement a program to perform arithmetic, relational, logical, assignment,
+increment/decrement, and bitwise operations. Display results clearly.
+
+CONCEPTS USED:
+- Arithmetic, Relational and Logical Operators
+- Assignment Operators (=, +=, -=, *=, /=, %=)
+- Increment and Decrement Operators (prefix and postfix)
+- Bitwise Operators (&, |, ^, ~, <<, >>)
+- printf() and format specifiers
+
+FILES IN THIS FOLDER:
+- Practical_7.c : C source code
+- Practical_7_Aim.txt : this file
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_7.c -o Practical_7
+  ./Practical_7

@@ -1,0 +1,25 @@
+PRACTICAL 43
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Write a Program in C to display the total number of appearances of a substring
+provided as input by the user in a given string.
+
+CONCEPTS USED:
+- Strings
+- String Functions
+- Loops
+- Conditional Statements
+- Arrays of Characters
+- Input and Output Functions
+
+FILES IN THIS FOLDER:
+- Practical_43.c : C source code
+- Practical_43_Aim.txt : this file
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_43.c -o Practical_43
+  ./Practical_43
+
+NOTE: gets() is used to read the strings (removed from the C11 standard; works in Code::Blocks / older GCC).

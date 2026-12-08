@@ -1,0 +1,27 @@
+PRACTICAL 15
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Write the following programs using switch case statement:
+  (a) To check that an input alphabet is vowel or consonant
+  (b) To check whether a number is positive, negative or zero
+
+CONCEPTS USED:
+- Switch Case Statement
+- Relational Operators
+- Variables and Data Types
+- Input and Output Functions
+- Character Handling
+
+FILES IN THIS FOLDER:
+- Practical_15.c : C source code
+- Practical_15_Aim.txt : this file
+
+PARTS (select at run time from the menu in Practical_15.c):
+  (a) Vowel or consonant (switch case)
+  (b) Positive, negative or zero (switch case)
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_15.c -o Practical_15
+  ./Practical_15

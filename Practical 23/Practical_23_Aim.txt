@@ -1,0 +1,22 @@
+PRACTICAL 23
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Given an array of integers, write a program to find all the duplicates in the
+array.
+
+CONCEPTS USED:
+- One Dimensional Array
+- Nested Loops
+- Searching and comparing elements
+- break and continue statements
+- Conditional Statements
+
+FILES IN THIS FOLDER:
+- Practical_23.c : C source code
+- Practical_23_Aim.txt : this file
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_23.c -o Practical_23
+  ./Practical_23

@@ -1,0 +1,23 @@
+PRACTICAL 35
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Write a program to swap two variables:
+  (a) By using temporary variable
+  (b) Without using temporary variable
+
+CONCEPTS USED:
+- Variables and Data Types
+- Assignment Operator
+- Arithmetic Operators
+- Swapping of Variables
+- Input and Output Functions
+
+FILES IN THIS FOLDER:
+- Practical_35.c : C source code
+- Practical_35_Aim.txt : this file
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_35.c -o Practical_35
+  ./Practical_35

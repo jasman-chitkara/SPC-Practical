@@ -1,0 +1,23 @@
+PRACTICAL 31
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Write a Program to show the use to input (Scanf)/output (Printf) statements
+and block structure of C-program by highlighting the features of "stdio.h".
+
+CONCEPTS USED:
+- Input and output functions
+- scanf() and printf()
+- variables and data types
+- block structure of c program
+- header file(stdio.h)
+- format specifiers(%d)
+
+FILES IN THIS FOLDER:
+- Practical_31.c : C source code
+- Practical_31_Aim.txt : this file
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_31.c -o Practical_31
+  ./Practical_31

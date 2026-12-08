@@ -1,0 +1,22 @@
+PRACTICAL 29
+Subject: Structured Programming Concepts (26CSE0105)
+Language: C
+
+AIM:
+Write a program in C to store the information of five employees using both
+concepts i.e. array of structure and array within structure.
+
+CONCEPTS USED:
+- Structures
+- Array of Structures
+- Character Arrays inside Structure
+- Loops
+- Input and Output Functions
+
+FILES IN THIS FOLDER:
+- Practical_29.c : C source code
+- Practical_29_Aim.txt : this file
+
+HOW TO COMPILE AND RUN:
+  gcc Practical_29.c -o Practical_29
+  ./Practical_29
